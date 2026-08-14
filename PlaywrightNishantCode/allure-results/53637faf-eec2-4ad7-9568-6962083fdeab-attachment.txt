@@ -1,0 +1,4 @@
+----- Before Each Test Case -----
+Click on Admin tab in left panel.
+[safeClick] Waiting for element to be visible and clicking | locator: locator('//span[text()=\'Admin\']')
+----- After Each Test Case -----
